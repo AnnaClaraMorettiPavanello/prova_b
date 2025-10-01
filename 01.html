@@ -1,0 +1,24 @@
+<script>
+    /*
+    Soma de Pares
+    Crie um programa que tenha um array de números: [15, 8, 90, 75, 102, 6, 43].
+    O programa deve primeiro pedir ao usuário para adicionar um novo número à lista.
+    Depois, usando for...of, o programa deve percorrer o array e calcular a soma apenas dos números pares.
+    Ao final, exiba a soma total dos números pares encontrados.
+    */
+
+    let numeros = [15, 8, 90, 75, 102, 6, 43];
+    let novoNumero = Number(prompt(`Informe um novo número.`));
+    let somaPares = 0;
+
+    numeros.push(novoNumero)
+
+    for (numero of numeros) {
+        if ((numero % 2) === 0){
+            somaPares = somaPares + numero; 
+        }
+    }
+
+    alert(somaPares);
+
+</script>
