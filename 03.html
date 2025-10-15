@@ -7,6 +7,14 @@
     Apresente para o usuário qual será o valor final da compra.
     */
 
-    const carrinhoCompras = [50.00, 15.50, 120.00, 80];                                 
+    const carrinhoCompras = [50.00, 15.50, 120.00, 80];
+    let desconto = Number(prompt(`Informe o percentual de desconto que deseja aplicar.`));
+    let valorFinal = 0;       
+
+    for ( let item of carrinhoCompras) {
+        if (item > 60) {
+            valorFinal.push(item)
+        }
+    }
 
 </script>
